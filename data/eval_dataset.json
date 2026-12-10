@@ -1,0 +1,39 @@
+[
+  {
+    "query": "Which candidates have experience with Databricks, Delta Lake, and PySpark?",
+    "relevant_candidates": [
+      "cand_01_arjun_mehta.txt"
+    ]
+  },
+  {
+    "query": "Find engineers skilled in C++ and low-latency backend microservices.",
+    "relevant_candidates": [
+      "cand_03_rohan_deshmukh.txt"
+    ]
+  },
+  {
+    "query": "Who has built RAG pipelines using LangChain and vector databases?",
+    "relevant_candidates": [
+      "cand_02_priya_nair.txt"
+    ]
+  },
+  {
+    "query": "Looking for someone who worked with Flutter, TypeScript, and Prisma.",
+    "relevant_candidates": [
+      "cand_04_sneha_kulkarni.txt"
+    ]
+  },
+  {
+    "query": "Candidates with Snowflake experience for analytics or data engineering.",
+    "relevant_candidates": [
+      "cand_01_arjun_mehta.txt",
+      "cand_06_ananya_sharma.txt"
+    ]
+  },
+  {
+    "query": "Who manages Kubernetes clusters and Terraform infrastructure?",
+    "relevant_candidates": [
+      "cand_05_vikram_singh.txt"
+    ]
+  }
+]
