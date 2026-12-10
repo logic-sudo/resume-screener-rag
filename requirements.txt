@@ -10,3 +10,4 @@ python-dotenv
 rank-bm25
 sentence-transformers
 streamlit
+langchain-classic>=1.0.0
